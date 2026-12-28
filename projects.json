@@ -68,5 +68,15 @@
     "hotspot": "Telefon-Setup",
     "dashboard": "http://telefon.local",
     "note": "BETA-Version: RX (Anruferkennung) & TX (Glocke IN2) beim USB-Flashen kurz abziehen!"
+  },
+  {
+    "title": "📡 [BETA] IR-Morse Transceiver PRO",
+    "name": "IR-Morse Transceiver PRO (Beta)",
+    "version": "1.0-beta",
+    "chip": "ESP8266",
+    "firmware": "firmware/morse.bin",
+    "hotspot": "Morse-Setup",
+    "dashboard": "http://morse1.local",
+    "note": "WICHTIG: Akku-Hauptschalter (ON/OFF) vor dem Anschließen eines USB-Kabels am Wemos D1 Mini unbedingt auf OFF stellen!"
   }
 ]
