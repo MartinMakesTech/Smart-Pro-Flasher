@@ -52,7 +52,7 @@
   {
     "title": "🐷 Smarte Spardose Pro",
     "name": "Smarte Spardose Pro",
-    "version": "1.0",
+    "version": "2.0",
     "chip": "ESP8266",
     "firmware": "firmware/spardose.bin",
     "hotspot": "Spardose-Setup",
