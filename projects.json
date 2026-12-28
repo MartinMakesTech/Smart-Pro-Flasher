@@ -72,7 +72,7 @@
   {
     "title": "📡 [BETA] IR-Morse Transceiver PRO",
     "name": "IR-Morse Transceiver PRO (Beta)",
-    "version": "1.0-beta",
+    "version": "0.9-beta",
     "chip": "ESP8266",
     "firmware": "firmware/morse.bin",
     "hotspot": "Morse-Setup",
